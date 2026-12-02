@@ -103,8 +103,8 @@ will read "not distinguishable"; that is the honest outcome, not a failure.
 
 **Status (24 Nov, evening): Day 2 done (`test-1`, 28 questions, 56/56 units, 0 errors) and the Day 3 documents were written the same evening (pooled table in the README, finding 11); nothing below needs to be run again.**
 
-Claude updates the README results table from runs `fresh-1` and `test-1` only (68 questions that were not tuned on), adds finding 11 (the
-result) to `docs/FINDINGS.md`, and updates the status file. No claim about "agentic is better" unless an interval excludes zero.
+Update the README results table from runs `fresh-1` and `test-1` only (68 questions that were not tuned on), add finding 11 (the
+result) to `docs/FINDINGS.md`, and update the status file. No claim about "agentic is better" unless an interval excludes zero.
 
 The tables are generated, not typed. On any day after the runs finish (no tokens, no keys):
 
@@ -136,7 +136,7 @@ Read it through the step table and the intervals in `docs/ABLATION.md`; with 28 
 
 ### Optional extension C, later: judge check (about 7,300 tokens per question)
 
-Judge-on on `--per-category 2` (16 questions, about 117,000 tokens), then label the same answers by hand with a sheet Claude prepares
+Judge-on on `--per-category 2` (16 questions, about 117,000 tokens), then label the same answers by hand with a sheet prepared
 from the saved run, to measure how often the judge agrees with a person. Until then, never present a judge score as a result.
 
 ## What this plan will and will not tell you

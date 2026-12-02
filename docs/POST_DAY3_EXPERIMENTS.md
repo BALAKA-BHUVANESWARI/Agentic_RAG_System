@@ -40,7 +40,7 @@
 
 **Observed problem.** In `fresh-1` (F26-F28) the LLM validator rejected three correct, cited, labelled external answers with
 `external_clearly_separated=false` (`graph/nodes/final_answer_validator.py`, rule at the `used_external` check), so external fallback was 0/3.
-Whether an answer starts with the required line is a fact code can decide (CLAUDE.md, "facts that code can decide").
+Whether an answer starts with the required line is a fact code can decide (project coding rule: "facts that code can decide").
 
 **Change (treatment).** When the flag is on, `used_external` answers are checked in code: pass the separation check if the rendered
 answer starts with the verbatim external-information line, the line is not repeated inside private-cited claims, and every
